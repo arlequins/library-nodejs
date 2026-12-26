@@ -1,67 +1,70 @@
 {
-  "name": "@arlequins/oauth2",
-  "version": "1.0.14",
-  "description": "oauth2",
-  "main": "dist/index.js",
-  "types": "dist/index.d.ts",
-  "exports": {
-    ".": {
-      "default": "./dist/index.js",
-      "types": "./dist/index.d.ts"
-    }
-  },
-  "scripts": {
-    "build": "tsc",
-    "prepare": "npm run build"
-  },
-  "files": [
-    "dist"
-  ],
-  "engines": {
-    "node": ">=24.x"
-  },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/arlequins/library-nodejs.git",
-    "directory": "packages/oauth2/"
-  },
-  "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/arlequins/library-nodejs/issues"
-  },
-  "publishConfig": {
-    "access": "public",
-    "registry": "https://registry.npmjs.org/"
-  },
-  "dependencies": {
-    "@node-oauth/oauth2-server": "^5.2.1",
-    "dayjs": "^1.11.20"
-  },
-  "devDependencies": {
-    "@arlequins/oauth2-drizzle": "^0.0.10",
-    "@types/express": "^5.0.0",
-    "@types/node": "^24.12.2",
-    "@types/pg": "^8.11.10",
-    "drizzle-orm": "^0.45.2",
-    "pg": "^8.14.0",
-    "tsx": "^4.21.0",
-    "typescript": "^5.9.3"
-  },
-  "peerDependencies": {
-    "drizzle-orm": ">=0.36.0",
-    "express": "^4.21.0 || ^5.0.0",
-    "pg": "^8.14.0"
-  },
-  "peerDependenciesMeta": {
-    "@arlequins/oauth2-drizzle": {
-      "optional": true
+    "name": "@arlequins/oauth2",
+    "version": "1.0.14",
+    "description": "oauth2",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "exports": {
+        ".": {
+            "default": "./dist/index.js",
+            "types": "./dist/index.d.ts"
+        }
     },
-    "drizzle-orm": {
-      "optional": true
+    "scripts": {
+        "build": "tsc",
+        "prepare": "npm run build"
     },
-    "pg": {
-      "optional": true
+    "files": [
+        "dist"
+    ],
+    "engines": {
+        "node": ">=24.x"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/arlequins/library-nodejs.git",
+        "directory": "packages/oauth2/"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/arlequins/library-nodejs/issues"
+    },
+    "publishConfig": {
+        "access": "public",
+        "registry": "https://registry.npmjs.org/"
+    },
+    "dependencies": {
+        "@node-oauth/oauth2-server": "^5.2.1",
+        "dayjs": "^1.11.20"
+    },
+    "devDependencies": {
+        "@arlequins/oauth2-drizzle": "^0.0.10",
+        "@types/express": "^5.0.0",
+        "@types/node": "^24.12.2",
+        "@types/pg": "^8.11.10",
+        "drizzle-orm": "^0.45.2",
+        "pg": "^8.14.0",
+        "tsx": "^4.21.0",
+        "typescript": "^5.9.3"
+    },
+    "peerDependencies": {
+        "drizzle-orm": ">=0.36.0",
+        "express": "^4.21.0 || ^5.0.0",
+        "pg": "^8.14.0"
+    },
+    "peerDependenciesMeta": {
+        "@arlequins/oauth2-drizzle": {
+            "optional": true
+        },
+        "drizzle-orm": {
+            "optional": true
+        },
+        "pg": {
+            "optional": true
+        }
+    },
+    "gitHead": "a6a61e7d5ba81440c5917c9e112e4da7391b66a9",
+    "overrides": {
+        "esbuild": "0.28.1"
     }
-  },
-  "gitHead": "a6a61e7d5ba81440c5917c9e112e4da7391b66a9"
 }

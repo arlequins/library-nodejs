@@ -20,6 +20,16 @@ jobs:
           for package in . packages/common-config packages/eslint-config-typescript packages/oauth2-drizzle packages/utils packages/oauth2; do
             (cd "$package" && npm ci --ignore-scripts --no-audit --no-fund)
           done
+      - name: Verify release tooling without publishing
+        run: |
+          set -euo pipefail
+          ./node_modules/.bin/lerna list --all --json > "$RUNNER_TEMP/packages.json"
+          node -e 'const names=require(process.argv[1]).map(p=>p.name).sort(); const expected=require("fs").readdirSync("packages").map(d=>require("./packages/"+d+"/package.json").name).sort(); require("assert").deepStrictEqual(names,expected)' "$RUNNER_TEMP/packages.json"
+          ./node_modules/.bin/lerna publish --help > "$RUNNER_TEMP/publish-help"
+          ./node_modules/.bin/lerna version --help > "$RUNNER_TEMP/version-help"
+          grep -q -- '--yes' "$RUNNER_TEMP/publish-help"
+          grep -q -- '--create-release' "$RUNNER_TEMP/version-help"
+          grep -q -- '--conventional-commits' "$RUNNER_TEMP/version-help"
       - name: Build packages before publishing
         run: |
           set -euo pipefail
