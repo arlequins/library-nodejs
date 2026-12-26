@@ -1,0 +1,28 @@
+name: Verify packages
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+      - name: Check all locked dependency trees
+        run: |
+          set -euo pipefail
+          for package in . packages/common-config packages/eslint-config-typescript packages/oauth2-drizzle packages/utils packages/oauth2; do
+            (cd "$package" && npm ci --ignore-scripts --no-audit --no-fund)
+          done
+      - name: Build packages before publishing
+        run: |
+          set -euo pipefail
+          for package in packages/oauth2-drizzle packages/utils packages/oauth2; do
+            (cd "$package" && npm run build)
+          done
