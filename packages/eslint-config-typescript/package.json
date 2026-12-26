@@ -1,43 +1,50 @@
 {
-  "name": "@arlequins/eslint-config-typescript",
-  "version": "2.0.3",
-  "description": "eslint config for typescript",
-  "keywords": [
-    "eslint",
-    "eslintconfig",
-    "eslint-config"
-  ],
-  "main": "index.js",
-  "scripts": {
-    "lint": "eslint .",
-    "lint:fix": "eslint . --fix"
-  },
-  "engines": {
-    "node": ">=24.x"
-  },
-  "peerDependencies": {
-    "eslint": "^9",
-    "eslint-config-prettier": "^9",
-    "eslint-import-resolver-typescript": "^4.4.4",
-    "eslint-plugin-import": "^2.32.0",
-    "eslint-plugin-prettier": "^5.5.5",
-    "eslint-plugin-sonarjs": "^4",
-    "globals": "^17.3.0",
-    "prettier": "^3.8.1",
-    "typescript-eslint": "^8.56.0"
-  },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/arlequins/library-nodejs.git",
-    "directory": "packages/eslint-config-typescript/"
-  },
-  "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/arlequins/library-nodejs/issues"
-  },
-  "publishConfig": {
-    "access": "public",
-    "registry": "https://registry.npmjs.org/"
-  },
-  "gitHead": "10d6787c0bddc8abddba401c94c03d3771e9a5a6"
+    "name": "@arlequins/eslint-config-typescript",
+    "version": "2.0.3",
+    "description": "eslint config for typescript",
+    "keywords": [
+        "eslint",
+        "eslintconfig",
+        "eslint-config"
+    ],
+    "main": "index.js",
+    "scripts": {
+        "lint": "eslint .",
+        "lint:fix": "eslint . --fix"
+    },
+    "engines": {
+        "node": ">=24.x"
+    },
+    "peerDependencies": {
+        "eslint": "^9",
+        "eslint-config-prettier": "^9",
+        "eslint-import-resolver-typescript": "^4.4.4",
+        "eslint-plugin-import": "^2.32.0",
+        "eslint-plugin-prettier": "^5.5.5",
+        "eslint-plugin-sonarjs": "^4",
+        "globals": "^17.3.0",
+        "prettier": "^3.8.1",
+        "typescript-eslint": "^8.56.0"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/arlequins/library-nodejs.git",
+        "directory": "packages/eslint-config-typescript/"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/arlequins/library-nodejs/issues"
+    },
+    "publishConfig": {
+        "access": "public",
+        "registry": "https://registry.npmjs.org/"
+    },
+    "gitHead": "10d6787c0bddc8abddba401c94c03d3771e9a5a6",
+    "overrides": {
+        "minimatch@>=3.0.0 <3.1.4": "3.1.5",
+        "brace-expansion@1.x": "1.1.21",
+        "brace-expansion@5.0.8": "5.1.6",
+        "semver@6.x": "6.3.2",
+        "minimatch@>=7.0.0 <11.0.12": "11.0.12"
+    }
 }
