@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.0.14](https://github.com/arlequins/library-nodejs/compare/@arlequins/oauth2@1.0.13...@arlequins/oauth2@1.0.14) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** address dependency security alerts ([#16](https://github.com/arlequins/library-nodejs/issues/16)) ([f49a8e6](https://github.com/arlequins/library-nodejs/commit/f49a8e63f32a1c5ddd466b0e1f2cbdd8d963f342))
+
+
+
+
+
 ## [1.0.13](https://github.com/arlequins/library-nodejs/compare/@arlequins/oauth2@1.0.12...@arlequins/oauth2@1.0.13) (2026-04-09)
 
 

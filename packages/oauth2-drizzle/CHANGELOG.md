@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.0.10](https://github.com/arlequins/library-nodejs/compare/@arlequins/oauth2-drizzle@0.0.9...@arlequins/oauth2-drizzle@0.0.10) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** address dependency security alerts ([#16](https://github.com/arlequins/library-nodejs/issues/16)) ([f49a8e6](https://github.com/arlequins/library-nodejs/commit/f49a8e63f32a1c5ddd466b0e1f2cbdd8d963f342))
+
+
+
+
+
 ## [0.0.9](https://github.com/arlequins/library-nodejs/compare/@arlequins/oauth2-drizzle@0.0.8...@arlequins/oauth2-drizzle@0.0.9) (2026-04-09)
 
 

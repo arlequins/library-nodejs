@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.0.3](https://github.com/arlequins/library-nodejs/compare/@arlequins/common-config@2.0.2...@arlequins/common-config@2.0.3) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** address dependency security alerts ([#16](https://github.com/arlequins/library-nodejs/issues/16)) ([f49a8e6](https://github.com/arlequins/library-nodejs/commit/f49a8e63f32a1c5ddd466b0e1f2cbdd8d963f342))
+
+
+
+
+
 ## [2.0.2](https://github.com/arlequins/library-nodejs/compare/@arlequins/common-config@2.0.1...@arlequins/common-config@2.0.2) (2026-04-08)
 
 
