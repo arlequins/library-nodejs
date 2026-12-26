@@ -9,5 +9,10 @@
         "prisma": "^6.19.3",
         "tsx": "^4.21.0",
         "typescript": "^5.9.3"
+    },
+    "overrides": {
+        "protobufjs@>=7.0.0 <7.6.6": "7.6.6",
+        "proxy-addr@2.0.7": "2.0.8",
+        "cross-spawn@7.0.6": "7.1.1"
     }
 }
