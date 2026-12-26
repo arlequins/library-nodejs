@@ -3,94 +3,61 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
-## [2.0.3](https://github.com/arlequins/library-nodejs/compare/@arlequins/eslint-config-typescript@2.0.2...@arlequins/eslint-config-typescript@2.0.3) (2026-12-26)
+## [2.0.4](https://github.com/arlequins/library-nodejs/compare/%40arlequins%2Feslint-config-typescript%402.0.3...%40arlequins%2Feslint-config-typescript%402.0.4) (2026-12-26)
 
+### Bug Fixes
+
+* **deps:** secure remaining dependencies ([#17](https://github.com/arlequins/library-nodejs/issues/17)) ([5584a7f](https://github.com/arlequins/library-nodejs/commit/5584a7fd4d3974071be283e24761058498e8a145))
+
+## [2.0.3](https://github.com/arlequins/library-nodejs/compare/@arlequins/eslint-config-typescript@2.0.2...@arlequins/eslint-config-typescript@2.0.3) (2026-12-26)
 
 ### Bug Fixes
 
 * **deps:** address dependency security alerts ([#16](https://github.com/arlequins/library-nodejs/issues/16)) ([f49a8e6](https://github.com/arlequins/library-nodejs/commit/f49a8e63f32a1c5ddd466b0e1f2cbdd8d963f342))
 
-
-
-
-
 ## [2.0.2](https://github.com/arlequins/library-nodejs/compare/@arlequins/eslint-config-typescript@2.0.1...@arlequins/eslint-config-typescript@2.0.2) (2026-04-08)
-
 
 ### Bug Fixes
 
 * version up and fix oauth2 ([#14](https://github.com/arlequins/library-nodejs/issues/14)) ([5c8aaf4](https://github.com/arlequins/library-nodejs/commit/5c8aaf4f0712c4e684e51ecea8367c638184bfb4))
 
-
-
-
-
 ## [2.0.1](https://github.com/arlequins/library-nodejs/compare/@arlequins/eslint-config-typescript@1.1.6...@arlequins/eslint-config-typescript@2.0.1) (2026-02-20)
-
 
 ### Bug Fixes
 
 * update version to major ([ae1f0cc](https://github.com/arlequins/library-nodejs/commit/ae1f0cc03ca3be5dc722b70459f392c0ead5d174))
 
-
-
-
-
 ## [1.1.6](https://github.com/arlequins/library-nodejs/compare/@arlequins/eslint-config-typescript@1.1.4...@arlequins/eslint-config-typescript@1.1.6) (2026-02-20)
-
 
 ### Performance Improvements
 
 * update codes ([49dd04a](https://github.com/arlequins/library-nodejs/commit/49dd04a44a4173e99865a7739bc5b42aa51720ad))
 
-
-
-
-
 ## [1.1.4](https://github.com/arlequins/library-nodejs/compare/@arlequins/eslint-config-typescript@1.1.2...@arlequins/eslint-config-typescript@1.1.4) (2026-02-20)
 
 **Note:** Version bump only for package @arlequins/eslint-config-typescript
-
-
-
-
 
 ## [1.1.2](https://github.com/arlequins/library-nodejs/compare/@arlequins/eslint-config-typescript@2.1.0...@arlequins/eslint-config-typescript@1.1.2) (2026-02-20)
 
 **Note:** Version bump only for package @arlequins/eslint-config-typescript
 
-
-
-
-
 # [2.1.0](https://github.com/arlequins/library-nodejs/compare/@arlequins/eslint-config-typescript@1.1.1...@arlequins/eslint-config-typescript@2.1.0) (2026-02-20)
-
 
 ### Features
 
 * update 2.0.0 ([#13](https://github.com/arlequins/library-nodejs/issues/13)) ([a3ea0cd](https://github.com/arlequins/library-nodejs/commit/a3ea0cd13a7ff791da9f04cf80d95ffb3b172883))
 
-
-
-
-
 ## [1.1.1](https://github.com/arlequins/library-nodejs/compare/@arlequins/eslint-config-typescript@1.1.0...@arlequins/eslint-config-typescript@1.1.1) (2025-09-16)
 
 **Note:** Version bump only for package @arlequins/eslint-config-typescript
 
-
-
-
-
 # 1.1.0 (2025-09-16)
-
 
 ### Bug Fixes
 
 * lint ([cfd0c17](https://github.com/arlequins/library-nodejs/commit/cfd0c1760223c910a7c7cb2f55561789acea5a46))
 * node engine version ([#2](https://github.com/arlequins/library-nodejs/issues/2)) ([879f942](https://github.com/arlequins/library-nodejs/commit/879f942925ce95298b1a398f1d07afe5388067ef))
 * package ([c00c357](https://github.com/arlequins/library-nodejs/commit/c00c357294a84ce43e5070c8b233e87f420e8b77))
-
 
 ### Features
 
